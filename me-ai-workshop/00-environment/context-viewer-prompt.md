@@ -1,6 +1,9 @@
 # WP00-02 上下文查看器与简体中文（可选）
 
-请安装并配置 https://github.com/Aideaon/skills-demo/tree/d7d331e7c36518162702b3940a485101a065dad4/me-ai-workshop/00-environment/antigravity-context-viewer，启用上下文查看器和客户端简体中文。本步骤是本地可选增强，不需要 GCP，也不阻塞后续工坊任务。
+请从以下公司目录安装上下文查看器并启用客户端简体中文。
+https://github.com/Aideaon/skills-demo/tree/d7d331e7c36518162702b3940a485101a065dad4/me-ai-workshop/00-environment/antigravity-context-viewer
+
+本步骤是本地可选增强，不需要 GCP，也不阻塞后续工坊任务。
 
 检查 Git 和 Node.js（>=22.4），只将公司仓库所示版本的 antigravity-context-viewer 子目录完整下载到本地；已有同源可用安装则复用。读取该目录的 README.md，在该目录运行 node cli.js check。该项目零运行依赖，无需 npm install。
 
