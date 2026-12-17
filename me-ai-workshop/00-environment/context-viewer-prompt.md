@@ -1,4 +1,4 @@
-# WP00-02 上下文查看器与简体中文（可选）
+# 上下文查看器与简体中文（可选）
 
 请从以下公司目录安装上下文查看器并启用客户端简体中文。
 https://github.com/Aideaon/skills-demo/tree/d7d331e7c36518162702b3940a485101a065dad4/me-ai-workshop/00-environment/antigravity-context-viewer
