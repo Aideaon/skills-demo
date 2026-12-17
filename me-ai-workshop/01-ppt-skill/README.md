@@ -13,4 +13,4 @@
 - [企业专项方案 PPT Prompt](ai-solution-ppt-prompt.md)
 - [验收清单](acceptance-checklist.md)
 
-保留原技能的人机协作规则：先确定风格、用途、内容范围，给出具体逐页方案并获得学员确认，再生成 PPTX（测试稿亦如此）。不将 Codex 的安装路径直接套用到 Antigravity。
+保留原技能的人机协作规则：先确定风格、用途、内容范围，给出具体逐页方案并获得学员确认，再生成 PPTX（测试稿亦如此）。安装路径以 Antigravity 实际使用的 Skill 目录为准。

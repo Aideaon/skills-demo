@@ -2,13 +2,13 @@
 
 ## 一次安装
 
-解压对应 Skill ZIP，在包目录执行以下命令。需要 Python 3.10+、Node 22+、FFmpeg 与 ffprobe 位于 PATH。安装器检查现有 Chrome 和 Playwright；缺少浏览器依赖时用 npm/Playwright 准备到用户缓存，需要网络。保留既有版本备份，不修改系统工具或登录账号。
+下载或解压完整 Skill，在包目录执行以下命令，将路径替换成 Antigravity 实际使用的 Skill 父目录。需要 Python 3.10+、Node 22+、FFmpeg 与 ffprobe 位于 PATH。安装器检查现有 Chrome 和 Playwright；缺少浏览器依赖时用 npm/Playwright 准备到用户缓存，需要网络。保留既有版本备份，不修改系统工具或登录账号。
 
 ```sh
-python3 install.py
+python3 install.py --destination "/path/to/workspace/.agents/skills"
 ```
 
-也可用 `--destination /path/to/skills` 指定安装目录。装好后在 Codex 中按 Skill 名调用。已经安装的副本也可独立运行，不需要原大会工程或团队共享目录。
+必须显式通过 `--destination` 指定 Skill 父目录，安装器自动追加 `me-conference-brand-video` 子目录，避免装入错误位置。安装后在 Antigravity 中重载 Skill（必要时新建会话），按 Skill 名调用。Playwright 优先复用 `ME_PLAYWRIGHT` 指定目录、独立用户缓存或 Node 可解析的已有依赖；缺少时安装器自动准备。已经安装的副本也可独立运行，不需要原大会工程或团队共享目录。
 
 ## 从配置到交付
 

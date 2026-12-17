@@ -2,12 +2,12 @@
 
 ## WP06-01 安装品牌活动视频生成 Skill
 
-请在当前 Antigravity 工作空间安装或更新「品牌活动视频生成」Skill（me-conference-brand-video v1.2.0）：
+请在当前 Antigravity 工作空间安装或更新「品牌活动视频生成」Skill（me-conference-brand-video v1.2.1）：
 https://github.com/Aideaon/skills-demo/tree/main/me-ai-workshop/10-brand-event-video/me-conference-brand-video
 
-获取完整 Skill 子目录，保留 SKILL.md、references、templates、install.py 与 engine 的目录结构，记录实际来源 commit。自动定位 Anti 实际加载的 Skill 目录，优先使用当前工作空间的 .agents/skills；已有可用版本则复用，更新时保留备份。安装器默认面向 Codex，务必显式指定 Anti 的 Skill 父目录，例如从下载的包目录运行 python3 install.py --destination "<当前工作空间>/.agents/skills"，不要默认装到 ~/.codex/skills。
+获取完整 Skill 子目录，保留 SKILL.md、references、templates、install.py 与 engine 的目录结构，记录实际来源 commit。自动定位 Antigravity 实际加载的 Skill 目录，优先使用当前工作空间的 .agents/skills；同版本且可用则复用，更新时保留备份。安装时须显式指定该 Skill 父目录，例如从下载的包目录运行 python3 install.py --destination "<当前工作空间>/.agents/skills"，避免误装到其他位置。
 
-按 Skill 文档检查 Python 3.10+、Node 22+、FFmpeg、ffprobe 与 Chrome/Playwright，复用已有依赖，自动解决可在项目或用户缓存内处理的问题；缺少系统级工具、权限或网络时集中说明必要操作。在实际已安装的 Skill 目录中运行 node engine/run.cjs doctor，检查本地渲染环境。本步仅完成安装及必要检查，不制作客户视频，不要求 GCP、GE、BQ、MCP 或付费模型凭据。
+按 Skill 文档检查 Python 3.10+、Node 22+、FFmpeg、ffprobe 与 Chrome/Playwright，复用已有依赖，自动解决可在项目或用户缓存内处理的问题；缺少系统级工具、权限或网络时集中说明必要操作。在实际已安装的 Skill 目录中运行 node engine/run.cjs doctor；如缺少本地浏览器依赖，在该已安装目录运行 node engine/run.cjs doctor --setup 后复查。本步仅完成安装及必要检查，不制作客户视频，不要求 GCP、GE、BQ、MCP 或付费模型凭据。
 
 报告实际安装路径、版本、来源 commit、环境检查结果和当前窗口是否已加载；仅复制文件不代表 Anti 已加载成功。
 

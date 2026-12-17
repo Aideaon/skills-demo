@@ -2,7 +2,6 @@
 import argparse
 from datetime import datetime
 import filecmp
-import os
 from pathlib import Path
 import re
 import shutil
@@ -20,7 +19,7 @@ def same_tree(left, right):
 def main():
     src = Path(__file__).resolve().parent
     parser = argparse.ArgumentParser()
-    parser.add_argument("--destination", type=Path, default=Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")) / "skills")
+    parser.add_argument("--destination", type=Path, required=True, help="Antigravity 实际使用的 Skill 父目录（如工作空间的 .agents/skills）")
     args = parser.parse_args()
     name = re.search(r"^name: ([a-z0-9-]+)$", (src / "SKILL.md").read_text(), re.M)[1]
     for executable in ("node", "ffmpeg", "ffprobe"):

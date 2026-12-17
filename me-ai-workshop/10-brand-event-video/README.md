@@ -12,9 +12,9 @@
 
 ## 来源与版本
 
-- 展示名称：品牌活动视频生成；技术标识：`me-conference-brand-video`；版本：1.2.0。
-- 来源：用户提供的 `GCP品牌活动视频skill.zip`（SHA-256：`064146af549e1daaebfd44ad19c532078dcb71e2c84184fd0549bbae90669abd`）。保留原技术标识、脚本、模板及参考文件；仅将 SKILL.md 主标题改为工作坊展示名称。原大会案例引用的源工程和品牌/语音素材不在此包内，仅用于方法参考，现场独立示例不依赖它们。
+- 展示名称：品牌活动视频生成；技术标识：`me-conference-brand-video`；版本：1.2.1（Antigravity 适配版）。
+- 来源：用户提供的 `GCP品牌活动视频skill.zip`（SHA-256：`064146af549e1daaebfd44ad19c532078dcb71e2c84184fd0549bbae90669abd`）。原包版本 1.2.0；保留技术标识、模板、导演方法及渲染流程，调整工作坊展示名称、安装目录参数与浏览器依赖定位，以适配 Antigravity，不依赖固定宿主目录。原大会案例引用的源工程和品牌/语音素材不在此包内，仅用于方法参考，现场独立示例不依赖它们。
 - 安装要求：Python 3.10+、Node 22+、FFmpeg、ffprobe、Chrome/Playwright。系统级工具或付费服务需按实际授权使用。
-- 验证：ZIP 完整性、Python 语法、JS/CJS 语法及 JSON 静态检查通过；当前环境 Python 版本低于要求且没有 FFmpeg/ffprobe，未进行实际安装或成片渲染，Anti 端到端待实测。
+- 验证：ZIP 完整性、Python/JS/JSON 静态检查通过；适配版的显式路径安装、同版本复用、更新备份和依赖查找在隔离测试环境中验证；实际本机缺少符合要求的 Python 与 FFmpeg/ffprobe，完整 Anti 客户端安装和 MP4 渲染仍待实测。
 
 素材、客户资料和第三方依赖遵守仓库安全与发布约定。

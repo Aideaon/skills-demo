@@ -1,6 +1,6 @@
 # Antigravity 实战完整 Prompt 手册
 
-版本 V0.9.3 · 2026-12-17 · 当前工作包顺排为 WP01–WP07：WP02 导入 BQ，WP03 企业业务系统接入为选做项，WP06 为品牌活动视频生成，WP07 为 Anti 咨询与 HTML 方案。分析 Agent 可使用数据仓库（BQ）、业务系统（MCP）或两者；旧 GE 场景提示词已归档。原版咨询流程据用户反馈已测试，HTML 改造版的 Anti 端到端待实测。
+版本 V0.9.4 · 2026-12-17 · 当前工作包顺排为 WP01–WP07：WP02 导入 BQ，WP03 企业业务系统接入为选做项，WP06 为品牌活动视频生成，WP07 为 Anti 咨询与 HTML 方案。分析 Agent 可使用数据仓库（BQ）、业务系统（MCP）或两者；旧 GE 场景提示词已归档。原版咨询流程据用户反馈已测试，HTML 改造版的 Anti 端到端待实测。
 
 同一客户使用同一工作空间，各任务可新建会话。按 WP01 → WP02 → WP04 → WP05 → WP06 跟练；需要业务系统数据时在 WP04 前选做 WP03，下午场直接使用 WP07。客户云环境在首次需要时确认并保存；WP06 本地视频制作和 WP07 本地咨询与 HTML 输出不要求云环境。复制对应指令即可。Anti 自动完成实现和排错，必要登录由客户手动完成；环境确认后复用，不重复审批执行计划。详细分析规则由 Skill 承担，不把历史报错逐项变成客户前置条件。
 
@@ -101,12 +101,12 @@ https://github.com/Aideaon/skills-demo/tree/d7d331e7c36518162702b3940a485101a065
 
 ### WP06-01 安装品牌活动视频生成 Skill
 
-请在当前 Antigravity 工作空间安装或更新「品牌活动视频生成」Skill（me-conference-brand-video v1.2.0）：
+请在当前 Antigravity 工作空间安装或更新「品牌活动视频生成」Skill（me-conference-brand-video v1.2.1）：
 https://github.com/Aideaon/skills-demo/tree/main/me-ai-workshop/10-brand-event-video/me-conference-brand-video
 
-获取完整 Skill 子目录，保留 SKILL.md、references、templates、install.py 与 engine 的目录结构，记录实际来源 commit。自动定位 Anti 实际加载的 Skill 目录，优先使用当前工作空间的 .agents/skills；已有可用版本则复用，更新时保留备份。安装器默认面向 Codex，务必显式指定 Anti 的 Skill 父目录，例如从下载的包目录运行 python3 install.py --destination "<当前工作空间>/.agents/skills"，不要默认装到 ~/.codex/skills。
+获取完整 Skill 子目录，保留 SKILL.md、references、templates、install.py 与 engine 的目录结构，记录实际来源 commit。自动定位 Antigravity 实际加载的 Skill 目录，优先使用当前工作空间的 .agents/skills；同版本且可用则复用，更新时保留备份。安装时须显式指定该 Skill 父目录，例如从下载的包目录运行 python3 install.py --destination "<当前工作空间>/.agents/skills"，避免误装到其他位置。
 
-按 Skill 文档检查 Python 3.10+、Node 22+、FFmpeg、ffprobe 与 Chrome/Playwright，复用已有依赖，自动解决可在项目或用户缓存内处理的问题；缺少系统级工具、权限或网络时集中说明必要操作。在实际已安装的 Skill 目录中运行 node engine/run.cjs doctor，检查本地渲染环境。本步仅完成安装及必要检查，不制作客户视频，不要求 GCP、GE、BQ、MCP 或付费模型凭据。
+按 Skill 文档检查 Python 3.10+、Node 22+、FFmpeg、ffprobe 与 Chrome/Playwright，复用已有依赖，自动解决可在项目或用户缓存内处理的问题；缺少系统级工具、权限或网络时集中说明必要操作。在实际已安装的 Skill 目录中运行 node engine/run.cjs doctor；如缺少本地浏览器依赖，在该已安装目录运行 node engine/run.cjs doctor --setup 后复查。本步仅完成安装及必要检查，不制作客户视频，不要求 GCP、GE、BQ、MCP 或付费模型凭据。
 
 报告实际安装路径、版本、来源 commit、环境检查结果和当前窗口是否已加载；仅复制文件不代表 Anti 已加载成功。
 

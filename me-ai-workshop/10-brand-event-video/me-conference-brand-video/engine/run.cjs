@@ -16,12 +16,16 @@ function shell(cmd,args,quiet=false) {
   return result.stdout;
 }
 function playwright(setup=false) {
-  const options=[process.env.ME_PLAYWRIGHT,path.join(os.homedir(),'.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core'),path.join(cache,'node_modules/playwright-core')].filter(Boolean);
+  const cachePackage=path.join(cache,'node_modules/playwright-core');
+  let resolved;
+  try {resolved=path.dirname(require.resolve('playwright-core/package.json'));}
+  catch {try {resolved=path.dirname(require.resolve('playwright-core'));} catch {}}
+  const options=[process.env.ME_PLAYWRIGHT,cachePackage,resolved].filter(Boolean);
   let found=options.find(p=>fs.existsSync(path.join(p,'package.json')));
   if(!found && setup) {
     fs.mkdirSync(cache,{recursive:true});
     shell('npm',['install','--prefix',cache,'--no-save','--no-package-lock','playwright-core@'+version]);
-    found=options.at(-1);
+    found=cachePackage;
   }
   if(!found) throw new Error('运行 node run.cjs doctor --setup 安装浏览器依赖');
   const driver=require(found);

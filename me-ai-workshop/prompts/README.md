@@ -1,6 +1,6 @@
 # Antigravity 实战 Prompt 中心
 
-[打开完整 Prompt 手册 V0.9.3](ANTIGRAVITY-PROMPTS.md)
+[打开完整 Prompt 手册 V0.9.4](ANTIGRAVITY-PROMPTS.md)
 
 客户在 Anti 复制对应任务即可。使用同一工作空间，各任务可开新会话；环境在首次需要时确认一次，后续复用。Anti 自主实现与排错，不要求工程模板，不逐项确认技术方案。
 
