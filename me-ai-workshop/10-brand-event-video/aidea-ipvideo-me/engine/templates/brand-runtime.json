@@ -1,0 +1,171 @@
+{
+  "presenter": {
+    "atlas": "assets/presenter-gestures-v20.png",
+    "cellSize": 724,
+    "mouthSource": [
+      448,
+      355
+    ],
+    "mouthTarget": [
+      779,
+      641
+    ],
+    "scale": 1.7320441988950277,
+    "poses": [
+      {
+        "name": "explain",
+        "cell": 0,
+        "label": "摊手讲解"
+      },
+      {
+        "name": "emphasis",
+        "cell": 1,
+        "label": "抬指提示"
+      },
+      {
+        "name": "greet",
+        "cell": 2,
+        "label": "抬掌致意"
+      }
+    ],
+    "fallback": "original-neutral",
+    "switchPolicy": "semantic-stage-boundaries",
+    "cover": {
+      "pose": "explain",
+      "expression": "curious",
+      "motion": "static_pose_with_voice_driven_mouth",
+      "theme": "model release: introduce a new capability",
+      "anchor": "bottom_left"
+    },
+    "motion": "small single settle rotation about fixed mouth; absolute source time",
+    "expressionAtlas": "assets/presenter-expressions-v21.png",
+    "expressions": [
+      {
+        "name": "focused",
+        "cell": 0,
+        "label": "专注分析"
+      },
+      {
+        "name": "curious",
+        "cell": 1,
+        "label": "好奇发现"
+      },
+      {
+        "name": "smile",
+        "cell": 2,
+        "label": "温和微笑"
+      }
+    ],
+    "expressionPolicy": "semantic stages; feathered eye/brow registration; original speech mouth remains energy-driven",
+    "actions": [
+      {
+        "start": 2.4,
+        "pose": "greet",
+        "expression": "smile"
+      },
+      {
+        "start": 20.8,
+        "pose": "explain",
+        "expression": "focused"
+      },
+      {
+        "start": 36.52,
+        "pose": "emphasis",
+        "expression": "curious"
+      },
+      {
+        "start": 52.52,
+        "pose": "greet",
+        "expression": "smile"
+      },
+      {
+        "start": 67.6,
+        "pose": "explain",
+        "expression": "focused"
+      },
+      {
+        "start": 80.44,
+        "pose": "emphasis",
+        "expression": "curious"
+      },
+      {
+        "start": 94.88,
+        "pose": "greet",
+        "expression": "smile"
+      },
+      {
+        "start": 114.88,
+        "pose": "explain",
+        "expression": "focused"
+      },
+      {
+        "start": 131.56,
+        "pose": "emphasis",
+        "expression": "curious"
+      },
+      {
+        "start": 147.32,
+        "pose": "greet",
+        "expression": "smile"
+      }
+    ]
+  },
+  "socialSafetyProfiles": [
+    {
+      "id": "wechat-channels",
+      "label": "微信视频号",
+      "evidence": "official-ad-reference-plus-project-organic-reserve",
+      "reserve": {
+        "top": 5.357142617984705,
+        "left": 6.388888888888888,
+        "right": 6.388888888888888,
+        "bottom": 12.053570890465586
+      },
+      "bottomLabel": "视频号账号 · 文案 · 底部互动区（参考）",
+      "note": "普通发布参考避让；左右按腾讯裁切线，底部另留文案空间。官方数值来自广告指南，非普通发布保证。",
+      "source": "https://training.tencentads.com/uploads/202306/iiP4sj9B_EQId5g.pdf#page=13"
+    },
+    {
+      "id": "wechat-ads",
+      "label": "微信视频号 · 广告参考",
+      "evidence": "official-training-2023-page13",
+      "reserve": {
+        "top": 12.03125,
+        "left": 6.388888888888888,
+        "right": 6.388888888888888,
+        "bottom": 8.28125
+      },
+      "bottomLabel": "官方广告遮挡参考 · 底部106 / 1280",
+      "note": "腾讯官方培训2023第13页：左右46、上154、下106（720×1280基准）。用于广告参考。",
+      "source": "https://training.tencentads.com/uploads/202306/iiP4sj9B_EQId5g.pdf#page=13"
+    },
+    {
+      "id": "tiktok-ads",
+      "label": "TikTok · 广告参考",
+      "evidence": "official-template-conservative-inscribed-rectangle",
+      "reserve": {
+        "top": 12.5,
+        "left": 11.11111111111111,
+        "right": 16.666666666666664,
+        "bottom": 34.375
+      },
+      "bottomLabel": "TikTok 广告文案 / 按钮避让",
+      "note": "官方In-Feed Standard LTR模板的保守矩形内接；带Anchor广告需要专用模板。只切标注，当前构图仍为视频号版。",
+      "source": "https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads?lang=en"
+    },
+    {
+      "id": "youtube-ads",
+      "label": "YouTube · 广告参考",
+      "evidence": "official-universal-video-ad-safe-zones",
+      "reserve": {
+        "top": 15.0,
+        "left": 4.444444444444445,
+        "right": 17.77777777777778,
+        "bottom": 35.0
+      },
+      "bottomLabel": "YouTube 广告CTA / 界面避让",
+      "note": "Google官方竖版广告安全区：上288、下672、左48、右192（1080×1920）。不等同Shorts普通发布。",
+      "source": "https://services.google.com/fh/files/misc/universalsafezones-youtube.pdf"
+    }
+  ]
+}
