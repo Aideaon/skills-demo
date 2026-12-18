@@ -101,22 +101,23 @@ https://github.com/Aideaon/skills-demo/tree/d7d331e7c36518162702b3940a485101a065
 
 ### WP06-01 安装品牌活动视频生成 Skill
 
-请在当前 Antigravity 工作空间安装或更新「品牌活动视频生成」Skill（me-conference-brand-video v1.2.1）：
-https://github.com/Aideaon/skills-demo/tree/main/me-ai-workshop/10-brand-event-video/me-conference-brand-video
+请在当前 Antigravity 工作空间安装或更新「品牌活动视频生成」Skill（aidea-ipvideo-me v1.7.0）。
 
-获取完整 Skill 子目录，保留 SKILL.md、references、templates、install.py 与 engine 的目录结构，记录实际来源 commit。自动定位 Antigravity 实际加载的 Skill 目录，优先使用当前工作空间的 .agents/skills；同版本且可用则复用，更新时保留备份。安装时须显式指定该 Skill 父目录，例如从下载的包目录运行 python3 install.py --destination "<当前工作空间>/.agents/skills"，避免误装到其他位置。
+https://github.com/Aideaon/skills-demo/tree/main/me-ai-workshop/10-brand-event-video/aidea-ipvideo-me
 
-按 Skill 文档检查 Python 3.10+、Node 22+、FFmpeg、ffprobe 与 Chrome/Playwright，复用已有依赖，自动解决可在项目或用户缓存内处理的问题；缺少系统级工具、权限或网络时集中说明必要操作。在实际已安装的 Skill 目录中运行 node engine/run.cjs doctor；如缺少本地浏览器依赖，在该已安装目录运行 node engine/run.cjs doctor --setup 后复查。本步仅完成安装及必要检查，不制作客户视频，不要求 GCP、GE、BQ、MCP 或付费模型凭据。
+只获取链接中的完整子目录，保留 SKILL.md、assets、references、scripts、engine、requirements.txt 和 LICENSE，记录来源 commit。确认当前工作空间实际加载的 Skill 路径，优先使用 .agents/skills/aidea-ipvideo-me。同版且文件完整时复用，更新前备份自定义内容及已有项目，不改动其他技能。
 
-报告实际安装路径、版本、来源 commit、环境检查结果和当前窗口是否已加载；仅复制文件不代表 Anti 已加载成功。
+按 engine/README.md 检查 Python 3.10+，在安装后的 engine 目录运行 python3 bootstrap.py 和 python3 run.py doctor，再用该目录 .venv 内的 Python 运行 ../scripts/validate.py。Windows 可用 python 启动。首次准备依赖需联网，遇到系统权限或网络限制时说明具体缺口。无需云账号，不调用付费服务，不制作正式视频。
+
+简要报告安装路径、版本、来源 commit、检查结果及当前窗口的加载状态。未验证加载时请明确说明。
 
 ### WP06-02 品牌活动视频生成
 
-请调用已安装的「品牌活动视频生成」Skill（me-conference-brand-video），为我提供的品牌及活动制作一条 15–30 秒、16:9 的品牌活动短片。
+请调用 aidea-ipvideo-me，用我提供的活动资料制作一条 15–30 秒、9:16 的中文竖屏 IP 解说视频（1080×1920，30 fps）。先确认活动主题、目标受众和希望观众采取的行动。以一个观众关心的问题开场，用真实演示或活动素材讲清一个亮点，最后给出活动信息和品牌收尾。
 
-按 Skill 简报确认品牌、活动、目标受众、传播主张、语言及可用素材；资料不足时集中提问，或按我确认的假设用虚构品牌和合成素材演示。先给出旁白/屏显、逐镜分镜、声画节奏及素材方案，确认一次后完成同源 HTML 预览和 MP4 导出。复用已有品牌资产，仅使用已获授权的素材；未经授权不使用真实客户数据、合作关系、客户 Logo 或付费生成服务。无真实证据时标为示意，不编造结果或合作背书。
+先给我口播稿、分镜和对应素材，确认后再制作。保留品牌角色、动态字幕和音波，同一场景随讲解逐步展开。只用获授权的素材，缺少资料时集中询问。优先使用已确认的配音，按实测人声校准字幕和动效。没有人声时先交付分镜或静音预演，另行授权后才能调用付费配音。不要把示例音或测试画面用作正式素材。
 
-按实际情况使用随包本地渲染引擎完成画面、字幕和音轨（如有）及技术 QA；如果依赖、素材或授权不足，先交付可以核验的阶段成果，明确尚未完成的输出。保存到当前项目的 outputs/brand-event-video/ 下的独立项目目录，给出实际生成的预览、MP4、SRT（如有）及可继续编辑的工程文件路径，简要说明已通过和未执行的验收项。不要将离线示例当作品牌正式成片。
+使用随包引擎预览和导出，在 outputs/brand-event-video/ 下独立保存项目。检查手机画幅、字幕遮挡、音画同步和转场连续帧。给出实际生成的 HTML 预览、MP4、可编辑工程与检查结果，说明未完成项。
 
 ## WP07｜Anti AI 场景咨询与 HTML 方案
 
