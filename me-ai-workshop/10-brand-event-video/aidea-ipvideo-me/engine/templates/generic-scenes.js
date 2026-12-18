@@ -2,9 +2,9 @@ function carbonMediaName(t,s){return s.media?.type==='video'?s.media.name:null;}
 function mount(i){
  current=i;const s=DATA.scenes[i];content.className='content '+s.id;frame.classList.toggle('is-cover',s.id==='cover');frame.classList.remove('is-end');let body='';
  if(s.id==='cover')body=`<div class="cover-official-still">${s.media?.type==='image'?`<img src="${s.media.src}" alt="主题主图">`:`<div style="padding:28px;font-size:27px;color:#6555d7;font-weight:900">${escapeHTML(s.tagline||'从信息，到行动')}</div>`}</div>`;
- else if(s.id==='end')body='<img class="end-logo" src="assets/me-logo-alpha.svg" alt="觅跃科技"><div class="detail">FOLLOW ME<br><small>更多跨境与 AI 资讯</small></div><p class="promise">我们下期见</p>';
+ else if(s.id==='end')body='';
  else if(s.media)body=s.media.type==='video'?`<div class="official-demo"><video muted playsinline preload="auto" src="${officialMedia.get(s.media.name)}"></video></div>`:`<div class="official-demo"><img style="width:100%;height:100%;object-fit:contain" src="${s.media.src}" alt="对应素材"></div>`;
- const title=s.id==='cover'?`<span class="cover-publisher">${escapeHTML(s.publisher||'觅跃科技')}</span><strong class="carbon-cover-name" style="white-space:normal;font-size:30px">${escapeHTML(s.title)}</strong>`:escapeHTML(s.title||'');
+ const title=s.id==='cover'?`<span class="cover-publisher">${escapeHTML(DATA.brand.name)}</span><strong class="carbon-cover-name" style="white-space:normal;font-size:30px">${escapeHTML(s.title)}</strong>`:escapeHTML(s.title||'');
  content.innerHTML=(s.id==='end'?'':`<p class="kicker">${escapeHTML(s.kicker||'')}</p><h1 class="title">${title}</h1>`)+body+'<canvas class="graphic" width="840" height="988"></canvas>';activeVideo=content.querySelector('video');
 }
 function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
