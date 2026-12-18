@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "default": "model-release-explainer",
+  "profiles": [
+    {
+      "id": "model-release-explainer",
+      "label": "模型发布解读",
+      "checklist": [
+        "发布事实",
+        "能力变化",
+        "案例证据",
+        "限制",
+        "使用入口",
+        "价格与计费范围（按内容需要）"
+      ],
+      "visual_strategies": [
+        "真实演示",
+        "流程节点",
+        "有依据的数据对比"
+      ]
+    },
+    {
+      "id": "model-review",
+      "label": "模型实测",
+      "checklist": [
+        "实际工作问题",
+        "官方演示与实测分源",
+        "原图与结果",
+        "指标口径",
+        "可用范围与人工复核",
+        "品牌收尾"
+      ],
+      "visual_strategies": [
+        "右侧来源标签",
+        "同尺度前后对照",
+        "语义图标与色卡",
+        "原图与细节分栏",
+        "关键词同步高亮"
+      ]
+    },
+    {
+      "id": "product-demo",
+      "label": "产品功能演示",
+      "checklist": [
+        "目标受众",
+        "输入",
+        "操作",
+        "输出",
+        "可用范围与限制"
+      ],
+      "visual_strategies": [
+        "大画幅实录",
+        "局部聚焦",
+        "连续步骤"
+      ]
+    },
+    {
+      "id": "business-case",
+      "label": "业务与获奖案例",
+      "checklist": [
+        "背景",
+        "方法",
+        "结果证据与口径",
+        "适用范围",
+        "奖项名称日期（如适用）"
+      ],
+      "visual_strategies": [
+        "现场实图",
+        "业务流程",
+        "真实结果对比"
+      ]
+    },
+    {
+      "id": "news-briefing",
+      "label": "科技资讯播报",
+      "checklist": [
+        "事件和日期",
+        "变化",
+        "影响对象",
+        "来源",
+        "事实与推断边界"
+      ],
+      "visual_strategies": [
+        "事实主视觉",
+        "关键证据",
+        "必要图解"
+      ]
+    }
+  ]
+}

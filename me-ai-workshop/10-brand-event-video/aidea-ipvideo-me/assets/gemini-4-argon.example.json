@@ -1,0 +1,78 @@
+{
+  "example_only": true,
+  "note": "V18声音基线验收记录与V26布局实例；所有数值仅为单片参考，不自动用于新片",
+  "content_type": "model-release-explainer",
+  "voice": {
+    "name": "Ember 2",
+    "rate": 1.1
+  },
+  "music": {
+    "title": "City Lights and Laughter",
+    "artist": "JYMusic",
+    "rate": 1
+  },
+  "effects": {
+    "event_count": 48,
+    "palette_count": 19,
+    "gain_policy": "实际试听后确定，本例数值不固化"
+  },
+  "duration_seconds": 110.73333333333333,
+  "frames": 3322,
+  "fps": 30,
+  "user_acceptance": {
+    "status": "accepted",
+    "date": "2026-11-03",
+    "scope": "V18 audio and original release"
+  },
+  "agent_complete_listening": "unverified",
+  "layout_example": {
+    "version": "V26",
+    "render_revision": "60e46a10d072",
+    "body_zones": {
+      "brand": [
+        44,
+        78
+      ],
+      "heading_optional": [
+        101,
+        160
+      ],
+      "main_with_heading": [
+        174,
+        490
+      ],
+      "main_without_heading": [
+        111,
+        490
+      ],
+      "buffer": [
+        490,
+        520
+      ],
+      "presenter_captions": [
+        520,
+        617
+      ],
+      "chapters": [
+        676.6666666667,
+        700.6666666667
+      ]
+    },
+    "platform": "wechat-channels",
+    "platform_evidence": "project-organic-reserve; official ad reference kept separate",
+    "actual_platform_upload_verified": false,
+    "caption_label": null,
+    "waveform": "above_avatar",
+    "cover_pose": "emphasis",
+    "cover_expression": "curious",
+    "approval_scope": "rules promoted by user; no fabricated additional viewing or listening acceptance",
+    "chapter_box": [
+      0,
+      676.6666666667,
+      420,
+      700.6666666667
+    ],
+    "chapter_bottom": 46,
+    "chapter_inset": 0
+  }
+}

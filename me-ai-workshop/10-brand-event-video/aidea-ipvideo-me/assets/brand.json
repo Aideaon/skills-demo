@@ -1,0 +1,256 @@
+{
+  "schema_version": 2,
+  "brand_name": "觅跃科技",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "logical_width": 420,
+    "logical_height": 746.6666666666666,
+    "scale": 2.5714285714285716
+  },
+  "theme": "light",
+  "palette": {
+    "paper": [
+      248,
+      251,
+      255
+    ],
+    "ink": [
+      24,
+      32,
+      59
+    ],
+    "accent": [
+      101,
+      85,
+      215
+    ],
+    "muted": [
+      82,
+      101,
+      129
+    ],
+    "cyan": [
+      159,
+      229,
+      246
+    ],
+    "white": [
+      255,
+      255,
+      255
+    ],
+    "line": [
+      220,
+      229,
+      243
+    ]
+  },
+  "background": {
+    "mode": "broad_light_ribbons",
+    "grid": false,
+    "ribbon_count": 2,
+    "white_inner_streaks": false,
+    "feather_px": 1.2,
+    "gradient_motion": true,
+    "motion": "seeded_smooth_irregular",
+    "deterministic": true,
+    "reduced_motion": "static",
+    "colors": [
+      [
+        177,
+        155,
+        255
+      ],
+      [
+        137,
+        217,
+        240
+      ]
+    ]
+  },
+  "brand_header": {
+    "logo_path": "me-logo-alpha.png",
+    "box": [
+      25,
+      44,
+      119,
+      78
+    ],
+    "follow_text": "FOLLOW ME",
+    "follow_box": [
+      310,
+      51,
+      394,
+      67
+    ],
+    "vector_logo_path": "me-logo-alpha.svg"
+  },
+  "avatar": {
+    "path": "avatar.png",
+    "source_size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "box": [
+      21,
+      538.6666666667,
+      99,
+      616.6666666667
+    ],
+    "clip": "none",
+    "transparent": true,
+    "role": "fallback_use_user_approved_character_first",
+    "cover_width": 174,
+    "mouth_anchor_normalized": [
+      0.6212121212121212,
+      0.511164274322169
+    ],
+    "pose_policy": "semantic_stages_with_registered_mouth_anchor",
+    "placement": "bottom_left",
+    "cover_box": [
+      21,
+      472.6666666667,
+      195,
+      646.6666666667
+    ]
+  },
+  "caption": {
+    "box": [
+      110,
+      539.6666666667,
+      393,
+      616.6666666667
+    ],
+    "font_size": 16,
+    "label": "",
+    "line_height": 1.55,
+    "max_lines": 2,
+    "auto_height": true,
+    "word_aware": true,
+    "label_placement": "none",
+    "bubble_tail": true,
+    "emphasis_font_size": 17,
+    "bubble_tail_alignment": "mouth",
+    "number_format": "arabic",
+    "waveform": {
+      "enabled": true,
+      "bars": 7,
+      "width": 39,
+      "height": 12,
+      "driver": "voice_energy",
+      "pause_with_voice": true,
+      "reduced_motion": "static",
+      "placement": "above_avatar",
+      "gap_above_avatar": 4,
+      "horizontal_alignment": "avatar_center"
+    },
+    "label_visible": false,
+    "padding_x": 14,
+    "padding_y": 12,
+    "min_width": 128,
+    "width_policy": "independent_layout_probe_preserve_line_count",
+    "hide_invalid_measurement_cache": true,
+    "sentence_periods": false
+  },
+  "narrative": {
+    "continuous_scenes": true,
+    "subtitle_timeline_independent": true,
+    "cut_on": "context_change",
+    "shared_html_video_timing": true,
+    "effects_timeline_independent": true
+  },
+  "audit": {
+    "required": true,
+    "auxiliary_min_font_size": 12,
+    "normal_text_min_contrast": 4.5,
+    "large_text_min_contrast": 3,
+    "empty_band_review_threshold": 72
+  },
+  "voice": {
+    "preferred": "project_approved",
+    "availability": "verify_per_run",
+    "preserve_on_visual_edit": true,
+    "new_project_candidate": "Rami"
+  },
+  "music": {
+    "enabled": true,
+    "audible_under_narration": true,
+    "preserve_on_visual_edit": true
+  },
+  "typography": {
+    "family": "MiSans",
+    "weights": {
+      "body": 500,
+      "title": 700,
+      "emphasis": 900
+    }
+  },
+  "packaging": {
+    "intro_mode": "spoken_title_then_short_brand",
+    "short_brand_line": "这里是觅跃科技，我们直接来看。",
+    "cover_duration_policy": "actual_title_plus_short_pause",
+    "closing_line": "今天就聊到这里。FOLLOW ME，更多跨境与 AI 资讯，我们下期见。",
+    "cta_caption_ownership": "page_replaces_bubble",
+    "fixed_outro": {
+      "reference": "ending-reference.png",
+      "tagline": "让 AI 走进真实业务",
+      "tagline_font_size": 18,
+      "tagline_weight": 500,
+      "tagline_color": "#584f7f",
+      "tagline_tracking": 1.2,
+      "accent_token": "AI",
+      "intro_transition": "soft_handoff",
+      "sound_transition": "whoosh_then_two_note_ding_dong",
+      "no_body_overlays": true
+    },
+    "cover_presenter": {
+      "selection": "theme_matched_pose_and_expression",
+      "identity": "preserve_approved_character",
+      "motion": "static_pose_with_voice_driven_mouth",
+      "avoid": "fixed_same_pose_every_video_or_random_unrelated_variation",
+      "anchor": "bottom_left",
+      "speech_animation": "voice_energy_mouth"
+    }
+  },
+  "audio_tracks": {
+    "independent": [
+      "voice",
+      "music",
+      "effects"
+    ],
+    "voice_rate": "project_setting",
+    "music_rate": "independent_project_setting",
+    "effects_clock": "playback_seconds",
+    "volume_policy": "audible_verified_per_project"
+  },
+  "layout": {
+    "mode": "reference_override_per_content_and_platform",
+    "main_bottom": 490,
+    "caption_lane_top": 520,
+    "minimum_visual_gap_reference": 30,
+    "chapter_progress": {
+      "enabled": true,
+      "body_only": true,
+      "box": [
+        0,
+        676.6666666667,
+        420,
+        700.6666666667
+      ],
+      "width_mode": "edge_to_edge",
+      "bottom": 46,
+      "font_size": 12,
+      "caption_gap_reference": 60
+    },
+    "platform": "project_setting",
+    "safe_overlay": "review_only_outside_canvas_controls"
+  }
+}
